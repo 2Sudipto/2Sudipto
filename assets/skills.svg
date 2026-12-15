@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-label="Skills. Hands-on means used in my labs, NetRiders job or competitions; basics means still early. Networking, hands-on: Cisco IOS CLI, VLANs and trunking, static routing, subnetting, Packet Tracer; basics: DHCP and DNS, network troubleshooting. Security, hands-on: Windows hardening, Linux hardening, fixing vulnerabilities, security policies; basics: Wireshark, Nmap, Metasploit. Systems, hands-on: Windows, Linux, hardware repair, laptop deployment, Raspberry Pi; basics: VMware, Proxmox. Learning next: OSPF, VPNs, firewalls, SIEM.">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#16181c" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="390" rx="14" fill="#0a0b0d"/>
+  <rect width="900" height="390" rx="14" fill="url(#grid)" opacity="0.6"/>
+  <rect x="0.5" y="0.5" width="899" height="389" rx="14" fill="none" stroke="#1e2228"/>
+
+  <!-- title bar + legend -->
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace" font-size="10" letter-spacing="1">
+    <text x="30" y="36" font-size="12" letter-spacing="0" fill="#8b929b">~$ <tspan fill="#8ecbff">show</tspan> skills</text>
+    <circle cx="644" cy="32" r="3.5" fill="#8ecbff"/>
+    <text x="654" y="36" fill="#8b929b">HANDS-ON</text>
+    <circle cx="730" cy="32" r="3.5" fill="none" stroke="#5c636c" stroke-width="1.3"/>
+    <text x="740" y="36" fill="#8b929b">BASICS / LEARNING</text>
+  </g>
+  <rect x="30" y="50" width="840" height="1" fill="#1e2228"/>
+
+  <!-- column headers -->
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" letter-spacing="2" fill="#8ecbff">
+    <text x="30" y="84">NETWORKING</text>
+    <text x="325" y="84">SECURITY</text>
+    <text x="620" y="84">SYSTEMS</text>
+  </g>
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace" font-size="9.5" letter-spacing="1" fill="#5c636c">
+    <text x="30" y="104">CCNA LABS · CYBERPATRIOT</text>
+    <text x="325" y="104">CYBERPATRIOT · SKILLSUSA</text>
+    <text x="620" y="104">NETRIDERS IT SUPPORT</text>
+  </g>
+
+  <!-- hands-on (filled dot) -->
+  <g fill="#8ecbff">
+    <circle cx="34" cy="129" r="3"/><circle cx="34" cy="153" r="3"/><circle cx="34" cy="177" r="3"/><circle cx="34" cy="201" r="3"/><circle cx="34" cy="225" r="3"/>
+    <circle cx="329" cy="129" r="3"/><circle cx="329" cy="153" r="3"/><circle cx="329" cy="177" r="3"/><circle cx="329" cy="201" r="3"/>
+    <circle cx="624" cy="129" r="3"/><circle cx="624" cy="153" r="3"/><circle cx="624" cy="177" r="3"/><circle cx="624" cy="201" r="3"/><circle cx="624" cy="225" r="3"/>
+  </g>
+  <g font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#e4e7eb">
+    <text x="46" y="134">Cisco IOS CLI</text>
+    <text x="46" y="158">VLANs &amp; trunking</text>
+    <text x="46" y="182">Static routing</text>
+    <text x="46" y="206">Subnetting</text>
+    <text x="46" y="230">Packet Tracer</text>
+
+    <text x="341" y="134">Windows hardening</text>
+    <text x="341" y="158">Linux hardening</text>
+    <text x="341" y="182">Fixing vulnerabilities</text>
+    <text x="341" y="206">Security policies</text>
+
+    <text x="636" y="134">Windows</text>
+    <text x="636" y="158">Linux</text>
+    <text x="636" y="182">Hardware repair</text>
+    <text x="636" y="206">Laptop deployment</text>
+    <text x="636" y="230">Raspberry Pi</text>
+  </g>
+
+  <!-- basics (hollow dot) -->
+  <rect x="30" y="252" width="840" height="1" fill="#1e2228" opacity="0.7"/>
+  <g fill="none" stroke="#5c636c" stroke-width="1.3">
+    <circle cx="34" cy="275" r="3"/><circle cx="34" cy="299" r="3"/>
+    <circle cx="329" cy="275" r="3"/><circle cx="329" cy="299" r="3"/><circle cx="329" cy="323" r="3"/>
+    <circle cx="624" cy="275" r="3"/><circle cx="624" cy="299" r="3"/>
+  </g>
+  <g font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#9aa1aa">
+    <text x="46" y="280">DHCP &amp; DNS</text>
+    <text x="46" y="304">Network troubleshooting</text>
+
+    <text x="341" y="280">Wireshark</text>
+    <text x="341" y="304">Nmap</text>
+    <text x="341" y="328">Metasploit</text>
+
+    <text x="636" y="280">VMware</text>
+    <text x="636" y="304">Proxmox</text>
+  </g>
+
+  <!-- learning queue -->
+  <rect x="30" y="348" width="840" height="1" fill="#1e2228"/>
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" letter-spacing="1">
+    <text x="30" y="372" fill="#8b929b">LEARNING NEXT <tspan fill="#8ecbff">▸</tspan> <tspan fill="#b4bac2">OSPF  ·  VPNs  ·  Firewalls  ·  SIEM</tspan></text>
+    <text x="870" y="372" fill="#5c636c" text-anchor="end">STUDYING FOR CCNA  ·  SEC+  ·  NET+  ·  A+</text>
+  </g>
+</svg>

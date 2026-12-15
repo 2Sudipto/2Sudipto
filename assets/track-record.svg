@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="Track record. SkillsUSA Cybersecurity: New York State Champion and NYC Champion 2026, national competitor. CyberPatriot 19, season in progress: team 1st in New York State in the State Round, Gold Division. CyberPatriot 18: team 2nd in New York State. St. John's University High School CTF, sponsored by Hack The Box: 2nd place team. TryHackMe: top 10 percent globally, 64 rooms, Pre Security path complete.">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#16181c" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="350" rx="14" fill="#0a0b0d"/>
+  <rect width="900" height="350" rx="14" fill="url(#grid)" opacity="0.6"/>
+  <rect x="0.5" y="0.5" width="899" height="349" rx="14" fill="none" stroke="#1e2228"/>
+
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace">
+    <text x="30" y="36" font-size="12" fill="#8b929b">~$ <tspan fill="#8ecbff">cat</tspan> track-record.log</text>
+    <text x="870" y="36" font-size="10" letter-spacing="1" fill="#5c636c" text-anchor="end">COMPETITIONS · CTF · PLATFORMS</text>
+  </g>
+  <rect x="30" y="50" width="840" height="1" fill="#1e2228"/>
+
+  <!-- timeline rail -->
+  <rect x="44" y="74" width="1" height="248" fill="#1f242b"/>
+
+  <g font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif">
+    <!-- row 1 -->
+    <circle cx="44.5" cy="86" r="5" fill="#0a0b0d" stroke="#8ecbff" stroke-width="2"/>
+    <text x="68" y="91" font-size="15.5" font-weight="600" fill="#f5f7fa">SkillsUSA Cybersecurity — New York State Champion</text>
+    <text x="68" y="110" font-size="12.5" fill="#9aa1aa">NYC Champion · 2026 national competitor · hardening, pen testing, cloud security</text>
+
+    <!-- row 2 -->
+    <circle cx="44.5" cy="140" r="5" fill="#0a0b0d" stroke="#8ecbff" stroke-width="2"/>
+    <text x="68" y="145" font-size="15.5" font-weight="600" fill="#f5f7fa">CyberPatriot 19 — 1st in New York, State Round</text>
+    <text x="68" y="164" font-size="12.5" fill="#9aa1aa">Gold Division · season in progress · I run the Cisco networking side</text>
+
+    <!-- row 3 -->
+    <circle cx="44.5" cy="194" r="5" fill="#0a0b0d" stroke="#8ecbff" stroke-width="2"/>
+    <text x="68" y="199" font-size="15.5" font-weight="600" fill="#f5f7fa">CyberPatriot 18 — 2nd in New York State</text>
+    <text x="68" y="218" font-size="12.5" fill="#9aa1aa">Windows &amp; Linux hardening under time pressure · Cisco networking component</text>
+
+    <!-- row 4 -->
+    <circle cx="44.5" cy="248" r="5" fill="#0a0b0d" stroke="#8ecbff" stroke-width="2"/>
+    <text x="68" y="253" font-size="15.5" font-weight="600" fill="#f5f7fa">St. John's University HS CTF — 2nd place</text>
+    <text x="68" y="272" font-size="12.5" fill="#9aa1aa">Sponsored by Hack The Box · digital forensics, OSINT, web exploitation</text>
+
+    <!-- row 5 -->
+    <circle cx="44.5" cy="302" r="5" fill="#0a0b0d" stroke="#8ecbff" stroke-width="2"/>
+    <text x="68" y="307" font-size="15.5" font-weight="600" fill="#f5f7fa">TryHackMe — Top 10% globally</text>
+    <text x="68" y="326" font-size="12.5" fill="#9aa1aa">64 rooms completed · Pre Security path certified</text>
+  </g>
+
+  <!-- placement chips -->
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.2" text-anchor="middle">
+    <rect x="764" y="76" width="106" height="22" rx="4" fill="#8ecbff" fill-opacity="0.08" stroke="#8ecbff" stroke-opacity="0.6"/>
+    <text x="817" y="91" fill="#8ecbff">1ST · NYS</text>
+    <rect x="764" y="130" width="106" height="22" rx="4" fill="#8ecbff" fill-opacity="0.08" stroke="#8ecbff" stroke-opacity="0.6"/>
+    <text x="817" y="145" fill="#8ecbff">1ST · NYS</text>
+    <rect x="764" y="184" width="106" height="22" rx="4" fill="#4c8dff" fill-opacity="0.08" stroke="#4c8dff" stroke-opacity="0.6"/>
+    <text x="817" y="199" fill="#4c8dff">2ND · NYS</text>
+    <rect x="764" y="238" width="106" height="22" rx="4" fill="#4c8dff" fill-opacity="0.08" stroke="#4c8dff" stroke-opacity="0.6"/>
+    <text x="817" y="253" fill="#4c8dff">2ND · CTF</text>
+    <rect x="764" y="292" width="106" height="22" rx="4" fill="#4c8dff" fill-opacity="0.08" stroke="#4c8dff" stroke-opacity="0.6"/>
+    <text x="817" y="307" fill="#4c8dff">TOP 10%</text>
+  </g>
+</svg>

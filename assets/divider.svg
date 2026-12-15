@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="16" viewBox="0 0 900 16" aria-hidden="true">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0" stop-color="#8ecbff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8ecbff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8ecbff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="g" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <rect x="0" y="7.5" width="900" height="1" fill="url(#l)"/>
+  <g>
+    <circle cy="8" r="4" fill="#8ecbff" filter="url(#g)"/>
+    <circle cy="8" r="2" fill="#8ecbff"/>
+    <animateTransform attributeName="transform" type="translate" from="120 0" to="780 0" dur="6s" repeatCount="indefinite"/>
+  </g>
+</svg>

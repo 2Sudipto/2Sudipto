@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Sudipto Halder — network engineer in the making, with a security mindset">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#16181c" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="900" height="260" fill="url(#fade)"/></mask>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arr" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L6 3L0 6z" fill="#8ecbff"/>
+    </marker>
+    <marker id="arrS" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0L6 3L0 6z" fill="#4c8dff"/>
+    </marker>
+    <clipPath id="type">
+      <rect x="38" y="50" width="0" height="26">
+        <animate attributeName="width" values="0;80;80" keyTimes="0;0.35;1" dur="4s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="frame"><rect width="900" height="260" rx="14"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="260" fill="#0a0b0d"/>
+    <rect width="900" height="260" fill="url(#grid)" mask="url(#gridMask)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="259" rx="14" fill="none" stroke="#1e2228"/>
+
+  <!-- identity -->
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace">
+    <text x="40" y="68" font-size="14" fill="#8ecbff" clip-path="url(#type)">~$ whoami</text>
+    <rect x="122" y="56" width="8" height="15" fill="#8ecbff">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="38" y="124" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5" fill="#f5f7fa">Sudipto Halder</text>
+  <text x="40" y="158" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#b4bac2">Network engineer in the making — with a security mindset.</text>
+  <rect x="40" y="182" width="28" height="2" fill="#8ecbff"/>
+  <text x="40" y="210" font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="#8b929b">BROOKLYN, NY  ·  CLASS OF 2027  ·  CCST CYBERSECURITY</text>
+
+  <!-- topology: NY <-> NJ over a serial WAN -->
+  <g stroke-width="1.5" fill="none">
+    <path d="M620 80V160M620 160L585 225M620 160L655 225" stroke="#2a2f36"/>
+    <path d="M820 80V160M820 160L785 225M820 160L855 225" stroke="#2a2f36"/>
+    <path d="M620 80H820" stroke="#8ecbff" stroke-opacity="0.7" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle r="3.5" fill="#8ecbff">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M655 225L620 160L620 80L820 80L820 160L855 225"/>
+    </circle>
+    <circle r="3" fill="#4c8dff">
+      <animateMotion dur="6s" begin="2s" repeatCount="indefinite" path="M785 225L820 160L820 80L620 80L620 160L585 225"/>
+    </circle>
+  </g>
+
+  <!-- routers -->
+  <g>
+    <circle cx="620" cy="80" r="17" fill="#111317" stroke="#8ecbff" stroke-width="1.5"/>
+    <circle cx="820" cy="80" r="17" fill="#111317" stroke="#8ecbff" stroke-width="1.5"/>
+    <g stroke="#8ecbff" stroke-width="1.5" marker-end="url(#arr)">
+      <path d="M622 80H630"/><path d="M618 80H610"/><path d="M620 78V70"/><path d="M620 82V90"/>
+      <path d="M822 80H830"/><path d="M818 80H810"/><path d="M820 78V70"/><path d="M820 82V90"/>
+    </g>
+  </g>
+
+  <!-- switches -->
+  <g>
+    <rect x="598" y="149" width="44" height="22" rx="4" fill="#111317" stroke="#4c8dff" stroke-width="1.5"/>
+    <rect x="798" y="149" width="44" height="22" rx="4" fill="#111317" stroke="#4c8dff" stroke-width="1.5"/>
+    <g stroke="#4c8dff" stroke-width="1.5" marker-end="url(#arrS)">
+      <path d="M607 156H630"/><path d="M633 164H610"/>
+      <path d="M807 156H830"/><path d="M833 164H810"/>
+    </g>
+  </g>
+
+  <!-- hosts -->
+  <g fill="#111317" stroke="#5c636c" stroke-width="1.5">
+    <rect x="576" y="219" width="18" height="12" rx="2"/><rect x="646" y="219" width="18" height="12" rx="2"/>
+    <rect x="776" y="219" width="18" height="12" rx="2"/><rect x="846" y="219" width="18" height="12" rx="2"/>
+  </g>
+
+  <g font-family="JetBrains Mono, SFMono-Regular, Consolas, Menlo, monospace" font-size="10" letter-spacing="1" fill="#8b929b" text-anchor="middle">
+    <text x="620" y="50">R1 · NY</text>
+    <text x="820" y="50">R2 · NJ</text>
+    <text x="720" y="72" fill="#8ecbff" fill-opacity="0.75">SERIAL /30</text>
+    <text x="572" y="164" text-anchor="end">SW1</text>
+    <text x="868" y="164" text-anchor="start">SW2</text>
+  </g>
+</svg>
