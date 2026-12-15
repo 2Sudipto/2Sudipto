@@ -101,10 +101,6 @@ discovery          ping sweep, saved reports
 
 > **Study notes** — CCNA and Security+ notes repo coming soon.
 
-## `~/activity`
-
-<img src="assets/contributions.svg" width="100%" alt="My GitHub contribution calendar for the last year, refreshed daily">
-
 <img src="assets/divider.svg" width="100%" alt="">
 
 <p align="center"><sub><code>networking first · security always</code></sub></p>
