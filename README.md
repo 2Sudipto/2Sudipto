@@ -71,7 +71,7 @@ goal:      network engineer → security engineer
   <img src="https://img.shields.io/badge/Hack_The_Box-0a0b0d?style=for-the-badge&logo=hackthebox&logoColor=8ecbff" alt="Hack The Box">
 </p>
 
-## `~/labs`
+## `~/projects`
 
 ### [CCNA-LABS](https://github.com/2Sudipto/CCNA-LABS) &nbsp;<img src="https://img.shields.io/github/last-commit/2Sudipto/CCNA-LABS?style=flat-square&label=updated&labelColor=1e2228&color=0a0b0d" alt="Last updated">
 
@@ -84,6 +84,20 @@ Hands-on networking labs built while studying for the CCNA. Each write-up has th
 | `02` | [Static Routing Between Two Sites (NY and NJ)](https://github.com/2Sudipto/CCNA-LABS/blob/main/Day%2002%20-%20Static%20Routing%20Between%20Two%20Sites%20%28NY%20and%20NJ%29.md) |
 | `03` | [Analyzing Traffic](https://github.com/2Sudipto/CCNA-LABS/blob/main/Day%2003%20-%20Analyzing%20Traffic.md) |
 <!-- LABS:END -->
+
+### [Network-Scanner](https://github.com/2Sudipto/Network-Scanner) &nbsp;<img src="https://img.shields.io/badge/Python-0a0b0d?style=flat-square&logo=python&logoColor=8ecbff&labelColor=1e2228" alt="Python">
+
+A port scanner for CTFs and practice labs, using only Python's standard library.
+
+```text
+tcp + udp scan     concurrent, 200 threads
+service detect     banner grabbing + version matching
+os fingerprint     TTL-based guess
+vuln hints         CVE + exploit suggestions per open port, CTF tips
+discovery          ping sweep, saved reports
+```
+
+<sub>For authorized testing only — my own machines, TryHackMe and Hack The Box.</sub>
 
 > **Study notes** — CCNA and Security+ notes repo coming soon.
 
