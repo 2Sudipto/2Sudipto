@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sudipto-halder-06039a343/"><img src="https://img.shields.io/badge/LinkedIn-0a0b0d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzhlY2JmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&logoColor=8ecbff&labelColor=0a0b0d&color=0a0b0d" alt="LinkedIn"></a>
-  <a href="mailto:sudiptohalder505@gmail.com"><img src="https://img.shields.io/badge/Email-0a0b0d?style=for-the-badge&logo=gmail&logoColor=8ecbff" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sudiptohalder505@gmail.com"><img src="https://img.shields.io/badge/Email-0a0b0d?style=for-the-badge&logo=gmail&logoColor=8ecbff" alt="Email"></a>
   <a href="https://www.credly.com/users/sudipto-halder.95151db9"><img src="https://img.shields.io/badge/Credly-0a0b0d?style=for-the-badge&logo=credly&logoColor=8ecbff" alt="Credly"></a>
   <a href="https://tryhackme.com/p/A1i3n.X"><img src="https://img.shields.io/badge/TryHackMe-0a0b0d?style=for-the-badge&logo=tryhackme&logoColor=8ecbff" alt="TryHackMe"></a>
 </p>
@@ -73,16 +73,16 @@ goal:      network engineer → security engineer
 
 ## `~/projects`
 
-### [CCNA-LABS](https://github.com/2Sudipto/CCNA-LABS) &nbsp;<img src="https://img.shields.io/github/last-commit/2Sudipto/CCNA-LABS?style=flat-square&label=updated&labelColor=1e2228&color=0a0b0d" alt="Last updated">
+### [networking-labs](https://github.com/2Sudipto/networking-labs) &nbsp;<img src="https://img.shields.io/github/last-commit/2Sudipto/networking-labs?style=flat-square&label=updated&labelColor=1e2228&color=0a0b0d" alt="Last updated">
 
 Hands-on networking labs built while studying for the CCNA. Each write-up has the topology, addressing table, configuration steps, verification output and what I learned. Built in Cisco Packet Tracer, with more labs on physical Cisco routers and switches.
 
 <!-- LABS:START -->
 | Lab | Write-up |
 |:---:|:---|
-| `01` | [Basic Switch and PC Connectivity](https://github.com/2Sudipto/CCNA-LABS/blob/main/Day%2001%20-%20Basic%20Switch%20and%20PC%20Connectivity.md) |
-| `02` | [Static Routing Between Two Sites (NY and NJ)](https://github.com/2Sudipto/CCNA-LABS/blob/main/Day%2002%20-%20Static%20Routing%20Between%20Two%20Sites%20%28NY%20and%20NJ%29.md) |
-| `03` | [Analyzing Traffic](https://github.com/2Sudipto/CCNA-LABS/blob/main/Day%2003%20-%20Analyzing%20Traffic.md) |
+| `01` | [Basic Switch and PC Connectivity](https://github.com/2Sudipto/networking-labs/blob/main/Day%2001%20-%20Basic%20Switch%20and%20PC%20Connectivity.md) |
+| `02` | [Static Routing Between Two Sites (NY and NJ)](https://github.com/2Sudipto/networking-labs/blob/main/Day%2002%20-%20Static%20Routing%20Between%20Two%20Sites%20%28NY%20and%20NJ%29.md) |
+| `03` | [Analyzing Traffic](https://github.com/2Sudipto/networking-labs/blob/main/Day%2003%20-%20Analyzing%20Traffic.md) |
 <!-- LABS:END -->
 
 ### [Network-Scanner](https://github.com/2Sudipto/Network-Scanner) &nbsp;<img src="https://img.shields.io/badge/Python-0a0b0d?style=flat-square&logo=python&logoColor=8ecbff&labelColor=1e2228" alt="Python">

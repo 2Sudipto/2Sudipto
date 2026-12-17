@@ -1,4 +1,4 @@
-"""Rebuild the CCNA lab table in README.md from the files in 2Sudipto/CCNA-LABS.
+"""Rebuild the CCNA lab table in README.md from the files in 2Sudipto/networking-labs.
 
 Every "Day NN - Title.md" file in that repo becomes one row, so a new lab
 shows up on the profile without editing the README by hand.
@@ -9,7 +9,7 @@ import re
 import urllib.parse
 import urllib.request
 
-REPO = "2Sudipto/CCNA-LABS"
+REPO = "2Sudipto/networking-labs"
 README = os.path.join(os.path.dirname(__file__), "..", "README.md")
 START, END = "<!-- LABS:START -->", "<!-- LABS:END -->"
 
