@@ -19,7 +19,7 @@ focus:     networking first, security always
 school:    Thomas A. Edison CTE High School — IT / Cybersecurity, class of 2027
 work:      IT support technician @ Cisco NetRiders — 500+ laptops deployed, 15+ tickets a week
 team:      Cisco networking lead @ CyberPatriot
-building:  CCNA labs in Packet Tracer and on physical Cisco routers & switches
+building:  networking labs in Packet Tracer and on physical Cisco routers & switches
 studying:  [CCNA, Security+, Network+, A+]
 goal:      network engineer → security engineer
 ```
